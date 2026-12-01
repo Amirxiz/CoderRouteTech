@@ -1,0 +1,2640 @@
+<!DOCTYPE html>
+<html dir="ltr" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <title>Christmas Code Studio \ CoderRouteTech</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="CoderRouteTech Learning offers coding tutorials, web development projects, interactive games, JavaScript experiments, and programming resources created by Amirxiz.">
+        <meta name="google-site-verification" content="lsY9mlUOcJiuDirQcSem_vXa7G1sRjkUNrOsefvBnn8" />
+        <meta name="msvalidate.01" content="4CF09523E14E17E84CCEE26C70B40637" />
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"/>
+        <link rel="icon" type="image/png" href="mainlogo.png">
+        <script>
+            window.addEventListener("load", () => {
+                const googleFonts = [...document.styleSheets].some(
+                    sheet => sheet.href && sheet.href.includes("fonts.googleapis.com")
+                );
+                
+                if (!googleFonts) {
+                    console.error("GOOGLE EQUIPMENT FAILED TO LOAD: Google Fonts stylesheet not detected.");
+                }
+            });
+
+            window.addEventListener("load", () => {
+                const googleFonts = [...document.styleSheets].some(
+                    sheet => sheet.href && sheet.href.includes("fonts.googleapis.com")
+                );
+                
+                if (googleFonts) {
+                    console.log(
+                        "GOOGLE EQUIPMENT LOADED: Google Font stylesheet detected & located. (MAIN USEAGE)"
+                    );
+                }
+            });
+
+            window.addEventListener("load", () => {
+                const cloudflareFonts = [...document.styleSheets].some(
+                    sheet => sheet.href && sheet.href.includes("cdnjs.cloudflare.com")
+                );
+                
+                if (cloudflareFonts) {
+                    console.log(
+                        "CLOUDFLARE LOADED"
+                    );
+                }
+            });
+        </script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+        <script> function removeMcAfeeElement() { const el = document.getElementById("PING_CONTENT_PUSH_NOTIFICATION"); if (el) { el.remove(); console.log("Removed PING_CONTENT_PUSH_NOTIFICATION"); } } removeMcAfeeElement(); const observer = new MutationObserver(() => { removeMcAfeeElement(); }); observer.observe(document.documentElement, { childList: true, subtree: true });
+        </script>
+        <style>
+            @import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css");
+
+            .mso {
+                font-family: 'Material Symbols Outlined';
+                font-weight: normal;
+                font-style: normal;
+                font-size: 24px;
+                line-height: 1;
+                display: inline-block;
+                font-feature-settings: 'liga';
+                -webkit-font-smoothing: antialiased;
+            }
+
+            .bi {
+                display: inline-block;
+                font-family: "bootstrap-icons";
+                font-style: normal;
+                font-weight: normal;
+                line-height: 1;
+            }
+
+            .bi-folder::before {
+                content: "\f1c1"; /* Unicode for folder icon */
+            }
+
+            
+
+            .fa, .fa-solid, .fa-regular, .fa-brands {
+                font-family: "Font Awesome 6 Free"; /* or Brands */
+                font-weight: 900; /* solid icons use heavy weight */
+                font-style: normal;
+                display: inline-block;
+                line-height: 1
+            }
+
+            .fa-code::before {
+                content: "\f121"; /* Unicode for code icon */
+            }
+
+            .fa-folder::before {
+                content: "\f07b"; /* Unicode for folder icon */
+            }
+
+            .fa-html5::before {
+                content: "\f13b"; /* Unicode for HTML5 icon */
+            }
+
+            .fa-css3-alt::before {
+                content: "\f38b"; /* Unicode for CSS3-alt icon */
+            }
+
+            .fa-square-js::before {
+                content: "\f3b8";
+            }
+
+            /* REMINDER: BEFORE DOING ANYTHING, ADD fa, fa-solid, fa-regular, or fa-brands */
+        </style>
+        <style id="-GOOGLE-EQUIPMENT-">
+            .source-sans-3 {
+                font-family: "Source Sans 3", sans-serif;
+                font-style: normal;
+            }
+            
+            .roboto {
+                font-family: "Roboto", sans-serif;
+                font-style: normal;
+            }
+            
+            .source-code-pro {
+                font-family: "Source Code Pro", monospace;
+                font-style: normal;
+            }
+        </style>
+        <style id="-MAIN-STYLE-">
+            :root {
+                color-scheme: dark;
+                --armyBlack: #08140d;
+                --abacusDarkBlue: #102018;
+                --Midnight: #102018;
+                --Space: #173024;
+                --borderColor: #24573a;
+                --siteGrey: #b6d3c0;
+                --char: #2a5038;
+                --accent: #ff5a5a;
+                --accentBlue: #4dff95;
+                --hoverArmyBlack: rgba(77, 255, 149, 0.10);
+                --hoverAbacusDB: rgba(255, 90, 90, 0.12);
+                --sourceCode: "Source Code Pro", monospace;
+                --Roboto: "Roboto", sans-serif;
+                --sourceSans: "Source Sans 3", sans-serif;
+                --borderMain: 1px solid var(--borderColor);
+                --shadow: 0 12px 32px rgba(0, 0, 0, 0.22);
+            }
+
+            * {
+                box-sizing: border-box;
+            }
+
+            html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+            }
+
+            body {
+                overflow: hidden;
+                background: var(--armyBlack);
+                color: #edf3fb;
+                font-family: var(--sourceSans);
+            }
+
+            body::before {
+                content: "";
+                position: fixed;
+                z-index: 20;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 5px;
+                pointer-events: none;
+                background: repeating-linear-gradient(
+                    135deg,
+                    #d62828 0,
+                    #d62828 16px,
+                    #f7f7f7 16px,
+                    #f7f7f7 32px,
+                    #2d8f4e 32px,
+                    #2d8f4e 48px
+                );
+                box-shadow: 0 2px 12px rgba(255, 90, 90, 0.35);
+            }
+
+            .sider {
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+            }
+
+            #maincontainer {
+                width: 100%;
+                height: 100%;
+                display: flex;
+                flex-direction: column;
+            }
+
+            #container {
+                min-height: 0;
+                flex: 1;
+                display: flex;
+                flex-direction: row;
+                background: var(--armyBlack);
+            }
+
+            #topbar {
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                gap: 24px;
+                font-family: var(--Roboto);
+                font-style: normal;
+                background-color: var(--Midnight);
+                background-image: linear-gradient(110deg, #102018, #08140d 62%, #173024);
+                color: #f3f7ff;
+                flex: 0 0 68px;
+                width: 100%;
+                border-bottom: var(--borderMain);
+                padding: 0 24px;
+                box-shadow: var(--shadow);
+                z-index: 1;
+            }
+
+            #topbar > div {
+                padding: 0 !important;
+            }
+
+            #topbar > div:first-child h2 {
+                font-size: 19px;
+                font-weight: 700;
+                letter-spacing: 0.02em;
+            }
+
+            #topbar > div:first-child h2::before {
+                content: "CR";
+                display: inline-grid;
+                place-items: center;
+                width: 32px;
+                height: 32px;
+                margin-right: 10px;
+                border-radius: 10px;
+                background: linear-gradient(145deg, #ff5a5a, #4dff95);
+                color: #101923;
+                font-family: var(--Roboto);
+                font-size: 12px;
+                vertical-align: middle;
+            }
+
+            #topbar > div:nth-child(2) {
+                display: flex;
+                flex-direction: column;
+                gap: 2px;
+                color: var(--siteGrey);
+                font-size: 11px;
+                line-height: 1.25;
+            }
+
+            #sidebar {
+                flex: 0 0 58px;
+                height: 100%;
+                background: #102018;
+                border-right: var(--borderMain);
+            }
+
+            #sidebar2 {
+                flex: 0 0 208px;
+                height: 100%;
+                padding: 20px 16px;
+                background: #0d1a12;
+                border-right: var(--borderMain);
+                color: var(--siteGrey);
+                font-family: var(--Roboto);
+            }
+
+            #sidebar2 h4 {
+                color: #e8eff8;
+                font-size: 12px !important;
+                font-weight: 700;
+                letter-spacing: 0.08em;
+                text-align: left !important;
+                text-transform: uppercase;
+            }
+
+            #sidebar2 hr {
+                border: 0;
+                border-top: 1px solid var(--borderColor);
+                margin: 14px 0;
+            }
+
+            #sidebar2 footer {
+                font-size: 13px !important;
+                line-height: 1.7;
+                opacity: 1 !important;
+                text-align: left !important;
+            }
+
+            #sidebar2 .saves-panel[hidden],
+            #sidebar2 .about-panel[hidden] {
+                display: none;
+            }
+
+            .saves-panel {
+                display: flex;
+                height: 100%;
+                min-height: 0;
+                flex-direction: column;
+            }
+
+            .saves-heading {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 8px;
+            }
+
+            .saves-actions {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 6px;
+                margin: 12px 0 8px;
+            }
+
+            .saves-action {
+                min-width: 0;
+                padding: 6px 8px;
+                border: 1px solid #35445a;
+                border-radius: 6px;
+                background: #1b2636;
+                color: #dce6f4;
+                cursor: pointer;
+                font: 600 11px var(--Roboto);
+            }
+
+            .saves-action:hover:not(:disabled) {
+                border-color: var(--accent);
+                color: var(--accent);
+            }
+
+            .saves-action:disabled {
+                cursor: not-allowed;
+                opacity: 0.45;
+            }
+
+            .saves-list {
+                min-height: 0;
+                flex: 1 1 auto;
+                overflow: auto;
+            }
+
+            .saves-folder,
+            .saves-file {
+                display: flex;
+                align-items: center;
+                width: 100%;
+                gap: 5px;
+                border: 0;
+                border-radius: 5px;
+                background: transparent;
+                color: #aab8ca;
+                cursor: pointer;
+                font: 12px var(--Roboto);
+                text-align: left;
+            }
+
+            .saves-folder {
+                min-height: 30px;
+                padding: 4px 5px;
+            }
+
+            .saves-file {
+                min-height: 27px;
+                padding: 4px 5px 4px 21px;
+                font-size: 11px;
+            }
+
+            .saves-folder:hover,
+            .saves-file:hover {
+                background: #202b3b;
+                color: #edf3fb;
+            }
+
+            .saves-folder.selected,
+            .saves-file.selected {
+                background: #253448;
+                color: var(--accent);
+            }
+
+            .saves-folder .mso,
+            .saves-file .mso {
+                flex: 0 0 auto;
+                font-size: 17px;
+            }
+
+            .saves-file .file-html {
+                color: #e88b55;
+            }
+
+            .saves-file .file-css {
+                color: #8ab4f8;
+            }
+
+            .saves-file .file-js,
+            .saves-file .file-ts {
+                color: #fdd663;
+            }
+
+            .saves-label {
+                min-width: 0;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                white-space: nowrap;
+            }
+
+            .saves-empty {
+                padding: 8px 2px;
+                color: #8493a9;
+                font-size: 12px;
+                line-height: 1.5;
+            }
+
+            .saves-status {
+                min-height: 32px;
+                margin-top: 8px;
+                color: #8493a9;
+                font-size: 11px;
+                line-height: 1.4;
+                overflow-wrap: anywhere;
+            }
+
+            #codepage {
+                flex: 1 1 0;
+                min-width: 0;
+                height: 100%;
+                overflow: auto;
+                padding: 22px 24px !important;
+                resize: none;
+                border: 0;
+                white-space: pre-wrap;
+                overflow-wrap: anywhere;
+                outline: none;
+                font-family: var(--sourceCode);
+                font-size: 13px;
+                line-height: 1.75;
+                tab-size: 4;
+                background: #10141d;
+                color: #dce6f4;
+                caret-color: var(--accent);
+            }
+
+            #codepage:focus {
+                box-shadow: inset 0 0 0 1px rgba(99, 230, 190, 0.2);
+            }
+
+            #codepage::placeholder {
+                color: #718096;
+                opacity: 1;
+            }
+
+            #container > div[style*="display: flex"] {
+                flex: 1 1 0;
+                min-width: 0;
+                height: 100% !important;
+                overflow: hidden !important;
+                border-left: var(--borderMain) !important;
+                background: #f8fafc;
+            }
+
+            .sidebutton {
+                display: block;
+                padding: 11px 0;
+                width: 100%;
+                border: 0;
+                background: transparent;
+                cursor: pointer;
+                user-select: none;
+                color: #8493a9;
+                font-size: 24px;
+                transition: color 140ms ease, background-color 140ms ease;
+            }
+
+            #minitopbar {
+                width: 100%;
+                flex: 0 0 48px;
+                display: flex;
+                align-items: center;
+                gap: 6px;
+                padding: 0 12px;
+                background: #151d2a;
+                border-bottom: var(--borderMain);
+                user-select: none;
+            }
+
+            .preview-tabs {
+                display: flex;
+                align-items: center;
+                gap: 4px;
+                height: 100%;
+                margin-left: auto;
+            }
+
+            .preview-tab {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                gap: 7px;
+                min-height: 34px;
+                padding: 0 11px;
+                border: 1px solid transparent;
+                border-radius: 7px;
+                background: transparent;
+                color: #aab8ca;
+                cursor: pointer;
+                font: 500 12px var(--Roboto);
+                white-space: nowrap;
+            }
+
+            .preview-tab:hover {
+                color: #e8eff8;
+                background: rgba(255, 255, 255, 0.06);
+            }
+
+            .preview-tab.active {
+                border-color: #3a4658;
+                background: #222c3b;
+                color: #e8eff8;
+            }
+
+            .preview-tab .mso {
+                font-size: 18px;
+            }
+
+            .preview-tab:focus-visible,
+            .tree-entry:focus-visible {
+                outline: 2px solid #8ab4f8;
+                outline-offset: 2px;
+            }
+
+            #previewView,
+            #devtoolsView {
+                display: flex;
+                flex: 1 1 auto;
+                min-width: 0;
+                min-height: 0;
+                flex-direction: column;
+            }
+
+            #previewView[hidden],
+            #devtoolsView[hidden] {
+                display: none;
+            }
+
+            #minibottombar {
+                width: 100%;
+                flex: 0 0 30px;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                padding: 0 12px;
+                background: #151d2a;
+                border-top: var(--borderMain);
+                color: #8d9bb0;
+                font: 11px var(--Roboto);
+            }
+
+            #outputted {
+                display: block;
+                width: 100%;
+                flex: 1 1 auto;
+                min-height: 0;
+                outline: none;
+                border: 0;
+                background: #fff;
+            }
+
+            .devtools-workspace {
+                display: flex;
+                flex: 1 1 auto;
+                min-width: 0;
+                min-height: 0;
+                overflow: hidden;
+                background: #202124;
+                color: #e8eaed;
+                font-family: var(--Roboto);
+            }
+
+            .devtools-files {
+                flex: 0 0 230px;
+                min-width: 0;
+                overflow: auto;
+                border-right: 1px solid #3c4043;
+                background: #202124;
+            }
+
+            .devtools-files-heading {
+                position: sticky;
+                top: 0;
+                z-index: 1;
+                padding: 12px 14px 9px;
+                background: #202124;
+                color: #9aa0a6;
+                font-size: 10px;
+                font-weight: 700;
+                letter-spacing: 0.09em;
+                text-transform: uppercase;
+            }
+
+            .file-tree {
+                padding: 0 6px 12px;
+            }
+
+            .tree-entry {
+                display: flex;
+                align-items: center;
+                width: 100%;
+                min-height: 30px;
+                gap: 7px;
+                padding: 4px 8px;
+                border: 0;
+                border-radius: 4px;
+                background: transparent;
+                color: #bdc1c6;
+                cursor: pointer;
+                font: 12px var(--Roboto);
+                text-align: left;
+            }
+
+            .tree-entry:hover {
+                background: #2b2d30;
+            }
+
+            .tree-entry[aria-current="page"] {
+                background: #35383c;
+                color: #fff;
+            }
+
+            .tree-entry .tree-chevron {
+                width: 14px;
+                color: #9aa0a6;
+                font-size: 16px;
+            }
+
+            .tree-entry .tree-icon {
+                font-size: 18px;
+            }
+
+            .tree-entry .file-html {
+                color: #e88b55;
+            }
+
+            .tree-entry .file-css {
+                color: #8ab4f8;
+            }
+
+            .tree-entry .file-javascript {
+                color: #fdd663;
+            }
+
+            .tree-children {
+                padding-left: 15px;
+            }
+
+            .devtools-editor {
+                display: flex;
+                flex: 1 1 auto;
+                min-width: 0;
+                min-height: 0;
+                flex-direction: column;
+                background: #202124;
+            }
+
+            .source-tabbar {
+                display: flex;
+                flex: 0 0 38px;
+                align-items: center;
+                min-width: 0;
+                gap: 8px;
+                padding: 0 14px;
+                border-bottom: 1px solid #3c4043;
+                background: #292a2d;
+                color: #e8eaed;
+                font-size: 12px;
+            }
+
+            .source-tabbar .mso {
+                font-size: 17px;
+            }
+
+            #sourceViewer {
+                flex: 1 1 auto;
+                min-width: 0;
+                min-height: 0;
+                overflow: auto;
+                margin: 0;
+                padding: 12px 0;
+                color: #d7dae0;
+                font: 12px/1.65 var(--sourceCode);
+                tab-size: 4;
+            }
+
+            #sourceViewer[hidden],
+            .devtools-empty[hidden] {
+                display: none;
+            }
+
+            .source-line {
+                display: flex;
+                min-width: max-content;
+                min-height: 1.65em;
+                padding-right: 24px;
+                white-space: pre;
+            }
+
+            .source-line-number {
+                position: sticky;
+                left: 0;
+                flex: 0 0 48px;
+                padding: 0 12px 0 8px;
+                background: #202124;
+                color: #747a80;
+                text-align: right;
+                user-select: none;
+            }
+
+            .source-line-content {
+                padding-left: 12px;
+            }
+
+            .syntax-tag,
+            .syntax-keyword {
+                color: #8ab4f8;
+            }
+
+            .syntax-attribute,
+            .syntax-property {
+                color: #9ecbff;
+            }
+
+            .syntax-string,
+            .syntax-value {
+                color: #c3e88d;
+            }
+
+            .syntax-comment {
+                color: #80868b;
+                font-style: italic;
+            }
+
+            .syntax-number {
+                color: #f78c6c;
+            }
+
+            .syntax-selector {
+                color: #fdd663;
+            }
+
+            .syntax-operator {
+                color: #c792ea;
+            }
+
+            .devtools-empty {
+                display: grid;
+                flex: 1 1 auto;
+                place-items: center;
+                padding: 24px;
+                color: #9aa0a6;
+                font-size: 13px;
+                text-align: center;
+            }
+
+            #devtoolsStatus {
+                min-width: 0;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                white-space: nowrap;
+            }
+
+            @media (max-width: 900px) {
+                #sidebar2 {
+                    flex-basis: 170px;
+                }
+            }
+
+            @media (max-width: 680px) {
+                body {
+                    overflow: auto;
+                }
+
+                #maincontainer {
+                    min-height: 100%;
+                    height: auto;
+                }
+
+                #topbar {
+                    flex-basis: 62px;
+                    gap: 14px;
+                    padding: 0 14px;
+                }
+
+                #topbar > div:first-child h2 {
+                    font-size: 16px;
+                }
+
+                #sidebar {
+                    flex-basis: 48px;
+                    height: auto;
+                }
+
+                #sidebar2 {
+                    flex: 1 1 calc(100% - 48px);
+                    height: auto;
+                    padding: 13px 14px;
+                    border-right: 0;
+                }
+
+                .saves-panel {
+                    height: auto;
+                    min-height: 180px;
+                    max-height: 38vh;
+                }
+
+                #sidebar2 hr {
+                    margin: 8px 0;
+                }
+
+                #sidebar2 footer {
+                    line-height: 1.45;
+                }
+
+                #container {
+                    flex-wrap: wrap;
+                    align-content: flex-start;
+                    overflow: visible;
+                }
+
+                #codepage,
+                #container > div[style*="display: flex"] {
+                    flex: 0 0 100%;
+                    width: 100%;
+                    height: 45vh !important;
+                    min-height: 280px;
+                }
+
+                #codepage {
+                    border-top: var(--borderMain);
+                    padding: 16px !important;
+                }
+
+                #container > div[style*="display: flex"] {
+                    border-left: 0 !important;
+                    border-top: var(--borderMain);
+                }
+            }
+
+            @media (max-width: 520px) {
+                .preview-tab {
+                    gap: 4px;
+                    padding: 0 7px;
+                    font-size: 11px;
+                }
+
+                .devtools-files {
+                    flex-basis: 145px;
+                }
+
+                .tree-entry {
+                    gap: 4px;
+                    padding-right: 4px;
+                    padding-left: 4px;
+                    font-size: 11px;
+                }
+
+                .source-tabbar {
+                    padding: 0 9px;
+                }
+            }
+        </style>
+        <style id="-EXTRA-STYLE-">
+            h1, h2, h3, h4, h5, h6 {
+                margin: 0;
+            }
+            
+            #titletb {
+                cursor: pointer;
+            }
+
+            .sidebutton:hover {
+                background-color: var(--hoverAbacusDB);
+                color: var(--accent);
+            }
+
+            .sidebutton.active {
+                background-color: var(--hoverAbacusDB);
+                color: var(--accent);
+            }
+
+            #refresh {
+                color: #aab8ca;
+                cursor: pointer;
+                font-size: 24px;
+                padding: 7px;
+                border-radius: 8px;
+                border: 0;
+                background: transparent;
+            }
+
+            #create {
+                color: #aab8ca;
+                cursor: pointer;
+                font-size: 24px;
+                padding: 7px;
+                border-radius: 8px;
+                border: 0;
+                background: transparent;
+            }
+
+            #mainmenubtn {
+                color: #aab8ca;
+                cursor: pointer;
+                font-size: 24px;
+                padding: 7px;
+                border-radius: 8px;
+            }
+
+            #refresh:hover,
+            #create:hover,
+            #mainmenubtn:hover {
+                color: var(--accent);
+                background: var(--hoverAbacusDB);
+            }
+
+            #refresh:focus-visible,
+            #create:focus-visible,
+            #mainmenubtn:focus-visible,
+            .sidebutton:focus-visible {
+                outline: 2px solid var(--accent);
+                outline-offset: 2px;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="maincontainer">
+            <div id="topbar">
+                <div style="padding-top: 15px; padding-left: 15px;">
+                    <h2 id="titletb" aria-hidden="true">Coder-Route Christmas</h2>
+                    
+                </div>
+                <div style="padding-top: 15px; padding-left: 15px;">
+                    <h4 id="visits" aria-hidden="true">Visits:</h4>
+                    <h4 id="personalvisits" aria-hidden="true">Your Visits:</h4>
+                </div>
+            </div>
+            <div id="container">
+                <div id="sidebar">
+                    <div style="padding-top: 5px;"></div>
+                    <div style="color: white; text-align: center;">
+                        <h3 class="mso sidebutton" aria-hidden="true">file_open</h3> <!-- Files -->
+                        <h3 class="mso sidebutton" aria-hidden="true">settings_screen</h3> <!-- Settings -->
+                        <h3 class="mso sidebutton" aria-hidden="true">folder_shared</h3> <!-- Collab -->
+                        <h3 class="mso sidebutton" aria-hidden="true" id="codedocsbtn">unknown_document</h3> <!-- Code Documents -->
+                        <button class="mso sidebutton" id="savesButton" type="button" aria-label="Saves" title="Saves">save</button>
+                    </div>
+                </div>
+                <div id="sidebar2">
+                    <section id="aboutPanel" class="about-panel">
+                        <h4 style="font-size: 12px; opacity: 0.7; text-align: center;">About CoderRouteTech</h4>
+                        <hr>
+                        <footer style="font-size: 12px; opacity: 0.7; text-align: center;">
+                            Coding projects, web experiments,
+                            programming languages, and software
+                            development projects. All made by Amirxiz.
+                            Recently Revamped too, with all projects being updated (10/18/2026).
+                        </footer>
+                    </section>
+                    <section id="savesPanel" class="saves-panel" aria-label="Saved code folders" hidden>
+                        <div class="saves-heading">
+                            <h4>Saves</h4>
+                            <span class="mso" aria-hidden="true">folder_open</span>
+                        </div>
+                        <div class="saves-actions">
+                            <button id="chooseSiteFolder" class="saves-action" type="button">Choose website folder</button>
+                            <button id="newSaveFolder" class="saves-action" type="button">NEW</button>
+                            <button id="newSaveFile" class="saves-action" type="button" disabled>New file</button>
+                        </div>
+                        <div id="savesList" class="saves-list"></div>
+                        <div id="savesStatus" class="saves-status" role="status" aria-live="polite">Create a folder to start saving code.</div>
+                    </section>
+                </div>
+                <!-- MAINS -->
+                <textarea id="codepage" class="codetext" aria-label="HTML code editor" placeholder="Write HTML, or type html:xml / html:document and press Tab or Enter…" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false"></textarea>
+                <div style="display: flex; flex-direction: column; width: 100%; height: 100%; overflow: visible; border-left: 2px solid #524F4F;">
+                    <nav id="minitopbar" aria-label="Preview controls">
+                        <div class="mso" id="mainmenubtn" onclick="window.location.href='mainmenuCHS.html'">apps</div>
+                        <button class="mso" id="refresh" type="button" aria-label="Refresh preview" title="Refresh preview">
+                            refresh
+                        </button>
+                        <button class="mso" id="create" type="button" aria-label="Create page" title="Create page">
+                            fullscreen
+                        </button>
+                        <div class="preview-tabs" role="tablist" aria-label="Preview panels">
+                            <button class="preview-tab active" id="previewTab" type="button" role="tab" aria-selected="true" aria-controls="previewView">
+                                <span class="mso" aria-hidden="true">visibility</span><span>Preview</span>
+                            </button>
+                            <button class="preview-tab" id="devtoolsTab" type="button" role="tab" aria-selected="false" aria-controls="devtoolsView">
+                                <span class="mso" aria-hidden="true">terminal</span><span>DevTools</span>
+                            </button>
+                        </div>
+                    </nav>
+                    <section id="previewView" role="tabpanel" aria-labelledby="previewTab">
+                        <iframe id="outputted" title="Live HTML preview"></iframe>
+                    </section>
+                    <section id="devtoolsView" role="tabpanel" aria-labelledby="devtoolsTab" hidden>
+                        <div class="devtools-workspace">
+                            <aside class="devtools-files" aria-label="Source files">
+                                <div class="devtools-files-heading">Page files</div>
+                                <div id="fileTree" class="file-tree"></div>
+                            </aside>
+                            <section class="devtools-editor" aria-label="Source viewer">
+                                <div class="source-tabbar">
+                                    <span id="sourceFileIcon" class="mso" aria-hidden="true">code</span>
+                                    <span id="sourceFileName">Select a file</span>
+                                </div>
+                                <pre id="sourceViewer" aria-label="Syntax highlighted source"></pre>
+                                <div id="sourceEmpty" class="devtools-empty">Select a file from the tree to view its source.</div>
+                            </section>
+                        </div>
+                    </section>
+                    <nav id="minibottombar" aria-live="polite">
+                        <span class="mso" aria-hidden="true">info</span>
+                        <span id="devtoolsStatus">Preview ready</span>
+                    </nav>
+                </div>
+            </div>
+        </div>
+        <script>
+            document.getElementById("codedocsbtn").addEventListener("click", function() {
+                window.open("codedocuments.html", "_blank"); // Opens in new tab
+            });
+        </script>
+        <script data-type="text/javascript">
+            const codeEditor = document.getElementById("codepage");
+            const closingBodyTag = "<" + "/body>";
+            const htmlAbbreviations = {
+                "html:xml": '<html xmlns="http://www.w3.org/1999/xhtml"></html>',
+                "html:document": [
+                    "<html>",
+                    "    <head>",
+                    "        <title>Document</title>",
+                    "        <style>",
+                    "            body {",
+                    "                font-family: Verdana;",
+                    "            }",
+                    "        </style>",
+                    "    </head>",
+                    "    <body>",
+                    "        <h1>Hello, World!</h1>",
+                    "    " + closingBodyTag,
+                    "</html>"
+                ].join("\n")
+            };
+            const voidElements = new Set([
+                "area", "base", "br", "col", "embed", "hr", "img", "input",
+                "link", "meta", "param", "source", "track", "wbr"
+            ]);
+
+            function closeTagAfterInsertion(insertedText) {
+                if (!insertedText || !insertedText.endsWith(">")) {
+                    return;
+                }
+
+                const caret = codeEditor.selectionStart;
+                if (caret !== codeEditor.selectionEnd) {
+                    return;
+                }
+
+                const textBeforeCaret = codeEditor.value.slice(0, caret);
+                const completedClosingTag = textBeforeCaret.match(/<\/([a-z][a-z0-9:-]*)>$/i);
+                if (completedClosingTag) {
+                    const existingClosingTag = `</${completedClosingTag[1]}>`;
+                    if (codeEditor.value.slice(caret, caret + existingClosingTag.length).toLowerCase() === existingClosingTag.toLowerCase()) {
+                        const nextCaret = caret - completedClosingTag[0].length + existingClosingTag.length;
+                        codeEditor.setRangeText("", caret - completedClosingTag[0].length, caret, "preserve");
+                        codeEditor.setSelectionRange(nextCaret, nextCaret);
+                        return;
+                    }
+                }
+
+                const openingTag = textBeforeCaret.match(/<([a-z][a-z0-9:-]*)(?:\s[^<>]*)?>$/i);
+                if (!openingTag || voidElements.has(openingTag[1].toLowerCase())) {
+                    return;
+                }
+
+                const closingTag = `</${openingTag[1]}>`;
+                if (codeEditor.value.slice(caret, caret + closingTag.length).toLowerCase() === closingTag.toLowerCase()) {
+                    return;
+                }
+
+                codeEditor.setRangeText(closingTag, caret, caret, "end");
+                codeEditor.setSelectionRange(caret, caret);
+            }
+
+            function expandHtmlAbbreviation() {
+                if (codeEditor.selectionStart !== codeEditor.selectionEnd) {
+                    return false;
+                }
+
+                const textBeforeCaret = codeEditor.value.slice(0, codeEditor.selectionStart);
+                const abbreviation = textBeforeCaret.match(/(^|[\s>])(html:(?:xml|document))$/i);
+                if (!abbreviation) {
+                    return false;
+                }
+
+                const abbreviationStart = codeEditor.selectionStart - abbreviation[2].length;
+                const expansion = htmlAbbreviations[abbreviation[2].toLowerCase()];
+                codeEditor.setRangeText(expansion, abbreviationStart, codeEditor.selectionEnd, "end");
+                codeEditor.dispatchEvent(new Event("input", { bubbles: true }));
+                return true;
+            }
+
+            function insertIndentedTagBreak() {
+                if (codeEditor.selectionStart !== codeEditor.selectionEnd) {
+                    return false;
+                }
+
+                const caret = codeEditor.selectionStart;
+                const textBeforeCaret = codeEditor.value.slice(0, caret);
+                const textAfterCaret = codeEditor.value.slice(caret);
+                const openingTag = textBeforeCaret.match(/<([a-z][a-z0-9:-]*)(?:\s[^<>]*)?>[ \t]*$/i);
+                if (!openingTag || voidElements.has(openingTag[1].toLowerCase())) {
+                    return false;
+                }
+
+                const closingTag = textAfterCaret.match(/^[ \t]*<\/([a-z][a-z0-9:-]*)\s*>/i);
+                if (!closingTag || openingTag[1].toLowerCase() !== closingTag[1].toLowerCase()) {
+                    return false;
+                }
+
+                const openingWhitespaceLength = openingTag[0].match(/[ \t]*$/)[0].length;
+                const closingWhitespaceLength = closingTag[0].match(/^[ \t]*/)[0].length;
+                const openingStart = caret - openingTag[0].length;
+                const lineStart = textBeforeCaret.lastIndexOf("\n", openingStart - 1) + 1;
+                const outerIndent = textBeforeCaret.slice(lineStart, openingStart);
+                if (!/^[ \t]*$/.test(outerIndent)) {
+                    return false;
+                }
+
+                const replacementStart = caret - openingWhitespaceLength;
+                const replacementEnd = caret + closingWhitespaceLength;
+                const innerIndent = `${outerIndent}    `;
+                const insertion = `\n${innerIndent}\n${outerIndent}`;
+                codeEditor.setRangeText(insertion, replacementStart, replacementEnd, "preserve");
+                const nextCaret = replacementStart + 1 + innerIndent.length;
+                codeEditor.setSelectionRange(nextCaret, nextCaret);
+                codeEditor.dispatchEvent(new Event("input", { bubbles: true }));
+                return true;
+            }
+
+            codeEditor.addEventListener("keydown", (event) => {
+                if (event.key === "Enter" && (!codeEditor.dataset.fileType || codeEditor.dataset.fileType === "html")) {
+                    if (expandHtmlAbbreviation() || insertIndentedTagBreak()) {
+                        event.preventDefault();
+                        return;
+                    }
+                }
+
+                if (event.key === "Tab" && !event.shiftKey) {
+                    event.preventDefault();
+                    if (expandHtmlAbbreviation()) {
+                        return;
+                    }
+
+                    codeEditor.setRangeText(
+                        "    ",
+                        codeEditor.selectionStart,
+                        codeEditor.selectionEnd,
+                        "end"
+                    );
+                    codeEditor.dispatchEvent(new Event("input", { bubbles: true }));
+                    return;
+                }
+            });
+        </script>
+        <script data-type="console/javascript">
+            (() => {
+                const now = new Date();
+                console.log(`DOM loaded at: ${now.toLocaleTimeString()}`);
+                console.warn("! MAKE SURE TO NOT CHANGE THE REAL CODE !")
+                console.warn("If you can see this, and something is broken, reflect on your code! (:WARNING:)")
+            })();
+        </script>
+        <script data-type="text/javascript">
+            const editor = document.getElementById("codepage");
+
+            function getPageSource(code) {
+                if (/<title(?:\s|>)/i.test(code)) {
+                    return code;
+                }
+
+                if (/<head(?:\s[^>]*)?>/i.test(code)) {
+                    return code.replace(
+                        /<head(?:\s[^>]*)?>/i,
+                        (headTag) => `${headTag}<title>New Webpage</title>`
+                    );
+                }
+
+                if (/<html(?:\s[^>]*)?>/i.test(code)) {
+                    return code.replace(
+                        /<html(?:\s[^>]*)?>/i,
+                        (htmlTag) => `${htmlTag}<head><title>New Webpage</title></head>`
+                    );
+                }
+
+                return `<!DOCTYPE html><html><head><title>New Webpage</title></head><body>${code}${closingBodyTag}</html>`;
+            }
+
+            function saveCode() {
+                const code = editor.value;
+                localStorage.setItem("codeline-code", code);
+            }
+
+            function refresh() {
+                const code = editor.value;
+                if (editor.dataset.saveFileId && typeof window.refreshSavedPreview === "function") {
+                    window.refreshSavedPreview();
+                } else {
+                    document.getElementById("outputted").srcdoc = getPageSource(code);
+                }
+                saveCode();
+            }
+
+            window.addEventListener("load", () => {
+                if (typeof selectedSaveFileId !== "undefined" && selectedSaveFileId !== null) {
+                    return;
+                }
+                const savedCode = localStorage.getItem("codeline-code");
+                if (savedCode !== null) {
+                    editor.value = savedCode;
+                    refresh();
+                }
+            });
+
+            editor.addEventListener("input", (event) => {
+                if (!editor.dataset.fileType || editor.dataset.fileType === "html") {
+                    closeTagAfterInsertion(event.data);
+                }
+                saveCode();
+                if (!editor.dataset.saveFileId) {
+                    document.getElementById("outputted").srcdoc = getPageSource(editor.value);
+                }
+            });
+
+            function createSavedPage() {
+                const folder = findSaveFolder(selectedSaveFolderId);
+                const pageFile = findSaveFile(folder, folder && folder.previewFileId)
+                    || folder?.files.find((file) => file.name.toLowerCase() === "index.html")
+                    || folder?.files.find((file) => getSaveFileType(file.name)?.kind === "html");
+                const projectUrl = folder && pageFile ? getWebsiteProjectUrl(folder, pageFile) : null;
+                if (projectUrl) {
+                    const win = window.open("about:blank", "_blank");
+                    if (!win) {
+                        window.alert("The new tab was blocked. Allow pop-ups for this page, then try again.");
+                        return;
+                    }
+                    flushSiteProjectWrites(folder)
+                        .then(() => win.location.replace(projectUrl))
+                        .catch((error) => {
+                            win.close();
+                            window.alert(`Could not save the project files: ${error.message}`);
+                        });
+                    return;
+                }
+                const savedPage = editor.dataset.saveFileId
+                    && typeof window.getSavedPreviewSource === "function"
+                    ? window.getSavedPreviewSource()
+                    : null;
+                const previewFrame = document.getElementById("outputted");
+                const source = previewFrame.getAttribute("srcdoc")
+                    || savedPage?.source
+                    || getPageSource(editor.value);
+                if (typeof window.openCreatedSavedPage === "function") {
+                    if (!window.openCreatedSavedPage({ ...savedPage, source })) {
+                        window.alert("The new tab was blocked. Allow pop-ups for this page, then try again.");
+                    }
+                    return;
+                }
+
+                const win = window.open("about:blank", "_blank");
+                if (!win) {
+                    window.alert("The new tab was blocked. Allow pop-ups for this page, then try again.");
+                    return;
+                }
+
+                win.document.open();
+                win.document.write(source);
+                win.document.close();
+            }
+
+            function runPreviewControl(control) {
+                if (control === "create") {
+                    createSavedPage();
+                    return;
+                }
+                refresh();
+            }
+
+            ["refresh", "create"].forEach((control) => {
+                const button = document.getElementById(control);
+                button.addEventListener("click", () => runPreviewControl(control));
+                button.addEventListener("keydown", (event) => {
+                    if (event.key === "Enter" || event.key === " ") {
+                        event.preventDefault();
+                        runPreviewControl(control);
+                    }
+                });
+            });
+
+            editor.addEventListener("paste", (event) => {
+                const items = event.clipboardData?.items ?? [];
+                if ([...items].some((item) => item.type.startsWith("image/"))) {
+                    event.preventDefault();
+                    console.warn("Image pasting disabled.");
+                    return;
+                }
+
+                event.preventDefault();
+                const text = event.clipboardData.getData("text/plain");
+                editor.setRangeText(text, editor.selectionStart, editor.selectionEnd, "end");
+                editor.dispatchEvent(new InputEvent("input", {
+                    bubbles: true,
+                    inputType: "insertFromPaste",
+                    data: text
+                }));
+            });
+        </script>
+        <script data-type="text/javascript">
+            const savesButton = document.getElementById("savesButton");
+            const savesPanel = document.getElementById("savesPanel");
+            const aboutPanel = document.getElementById("aboutPanel");
+            const savesList = document.getElementById("savesList");
+            const savesStatus = document.getElementById("savesStatus");
+            const chooseSiteFolderButton = document.getElementById("chooseSiteFolder");
+            const newSaveFolderButton = document.getElementById("newSaveFolder");
+            const newSaveFileButton = document.getElementById("newSaveFile");
+            const savesEditor = document.getElementById("codepage");
+            const savesStorageKey = "coderoute-saved-code-folders";
+            let saveData = { version: 1, folders: [] };
+            let selectedSaveFolderId = null;
+            let selectedSaveFileId = null;
+            let expandedSaveFolders = new Set();
+            let savesStorageReady = true;
+            let siteDirectoryHandle = null;
+            const siteProjectDirectories = new Map();
+            const siteFileWriteTimers = new Map();
+            const siteFileWriteQueues = new Map();
+            const previewAssetUrls = new Map();
+            const siteFolderHandleDatabase = "coderoute-site-folder-handles";
+            const siteFolderHandleKey = "website-directory";
+
+            function setSavesStatus(message) {
+                savesStatus.textContent = message;
+            }
+
+            function createSaveId() {
+                return `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`;
+            }
+
+            function loadSaveData() {
+                try {
+                    const stored = localStorage.getItem(savesStorageKey);
+                    if (stored === null) {
+                        return;
+                    }
+
+                    const parsed = JSON.parse(stored);
+                    if (!parsed || !Array.isArray(parsed.folders)) {
+                        throw new Error("Saved folders have an invalid format.");
+                    }
+                    saveData = parsed;
+                } catch (error) {
+                    savesStorageReady = false;
+                    newSaveFolderButton.disabled = true;
+                    newSaveFileButton.disabled = true;
+                    setSavesStatus(`Could not load saved folders: ${error.message}`);
+                }
+            }
+
+            function persistSaveData() {
+                if (!savesStorageReady) {
+                    return false;
+                }
+
+                try {
+                    localStorage.setItem(savesStorageKey, JSON.stringify(saveData));
+                    return true;
+                } catch (error) {
+                    setSavesStatus(`Could not save your changes: ${error.message}`);
+                    return false;
+                }
+            }
+
+            function findSaveFolder(folderId) {
+                return saveData.folders.find((folder) => folder.id === folderId);
+            }
+
+            function findSaveFile(folder, fileId) {
+                return folder && folder.files.find((file) => file.id === fileId);
+            }
+
+            function openSiteFolderHandleDatabase() {
+                return new Promise((resolve, reject) => {
+                    const request = indexedDB.open(siteFolderHandleDatabase, 1);
+                    request.onupgradeneeded = () => {
+                        request.result.createObjectStore("handles");
+                    };
+                    request.onsuccess = () => resolve(request.result);
+                    request.onerror = () => reject(request.error || new Error("Could not open browser folder storage."));
+                });
+            }
+
+            async function storeSiteFolderHandle(handle) {
+                const database = await openSiteFolderHandleDatabase();
+                await new Promise((resolve, reject) => {
+                    const transaction = database.transaction("handles", "readwrite");
+                    transaction.objectStore("handles").put(handle, siteFolderHandleKey);
+                    transaction.oncomplete = resolve;
+                    transaction.onerror = () => reject(transaction.error || new Error("Could not save website folder permission."));
+                    transaction.onabort = () => reject(transaction.error || new Error("Saving website folder permission was cancelled."));
+                });
+                database.close();
+            }
+
+            async function loadSiteFolderHandle() {
+                const database = await openSiteFolderHandleDatabase();
+                const handle = await new Promise((resolve, reject) => {
+                    const transaction = database.transaction("handles", "readonly");
+                    const request = transaction.objectStore("handles").get(siteFolderHandleKey);
+                    request.onsuccess = () => resolve(request.result || null);
+                    request.onerror = () => reject(request.error || new Error("Could not restore website folder permission."));
+                });
+                database.close();
+                return handle;
+            }
+
+            function validateWebsiteFolderName(name) {
+                return Boolean(
+                    name
+                    && name !== "."
+                    && name !== ".."
+                    && !/[<>:"/\\|?*\u0000-\u001f]/.test(name)
+                    && !/[. ]$/.test(name)
+                    && !/^(con|prn|aux|nul|com[1-9]|lpt[1-9])(?:\..*)?$/i.test(name)
+                );
+            }
+
+            function getWebsiteProjectUrl(folder, file) {
+                if (!siteProjectDirectories.has(folder.id)) {
+                    return null;
+                }
+                return new URL(
+                    `${encodeURIComponent(folder.name)}/${encodeURIComponent(file.name)}`,
+                    window.location.href
+                ).href;
+            }
+
+            async function getWritableSiteDirectory(rootHandle) {
+                const pathParts = window.location.pathname
+                    .split("/")
+                    .filter(Boolean)
+                    .map((part) => decodeURIComponent(part));
+                pathParts.pop();
+                let directoryHandle = rootHandle;
+                for (const part of pathParts) {
+                    directoryHandle = await directoryHandle.getDirectoryHandle(part);
+                }
+                const currentPageName = decodeURIComponent(window.location.pathname.split("/").pop());
+                await directoryHandle.getFileHandle(currentPageName);
+                const permission = await directoryHandle.queryPermission({ mode: "readwrite" });
+                if (permission !== "granted") {
+                    const requestedPermission = await directoryHandle.requestPermission({ mode: "readwrite" });
+                    if (requestedPermission !== "granted") {
+                        throw new Error("Write access was not granted for the website folder.");
+                    }
+                }
+                return directoryHandle;
+            }
+
+            async function readSiteProjectFiles(directoryHandle) {
+                const files = [];
+                for await (const entry of directoryHandle.values()) {
+                    if (entry.kind !== "file" || !getSaveFileType(entry.name)) {
+                        continue;
+                    }
+                    const file = await entry.getFile();
+                    files.push({ name: entry.name, code: await file.text() });
+                }
+                return files;
+            }
+
+            async function connectExistingSiteProjects(directoryHandle) {
+                siteProjectDirectories.clear();
+                for (const folder of saveData.folders) {
+                    if (!validateWebsiteFolderName(folder.name)) {
+                        continue;
+                    }
+                    let projectDirectory;
+                    try {
+                        projectDirectory = await directoryHandle.getDirectoryHandle(folder.name);
+                    } catch (error) {
+                        if (error.name === "NotFoundError") {
+                            projectDirectory = await directoryHandle.getDirectoryHandle(folder.name, { create: true });
+                            siteProjectDirectories.set(folder.id, projectDirectory);
+                            for (const file of folder.files) {
+                                await writeSiteProjectFile(folder, file);
+                            }
+                        } else {
+                            throw error;
+                        }
+                    }
+                    folder.siteBacked = true;
+                    siteProjectDirectories.set(folder.id, projectDirectory);
+                    const diskFiles = await readSiteProjectFiles(projectDirectory);
+                    diskFiles.forEach((diskFile) => {
+                        const existingFile = folder.files.find(
+                            (file) => file.name.toLowerCase() === diskFile.name.toLowerCase()
+                        );
+                        if (existingFile) {
+                            existingFile.name = diskFile.name;
+                            existingFile.code = diskFile.code;
+                        } else {
+                            folder.files.push({
+                                id: createSaveId(),
+                                name: diskFile.name,
+                                code: diskFile.code
+                            });
+                        }
+                    });
+                    for (const file of folder.files) {
+                        if (!diskFiles.some((diskFile) => diskFile.name.toLowerCase() === file.name.toLowerCase())) {
+                            await writeSiteProjectFile(folder, file);
+                        }
+                    }
+                }
+                persistSaveData();
+                renderSaveFolders();
+                const activeFolder = findSaveFolder(selectedSaveFolderId);
+                const activeFile = findSaveFile(activeFolder, selectedSaveFileId);
+                if (activeFolder && activeFile) {
+                    renderSavedPreview(activeFolder);
+                }
+            }
+
+            async function restoreWebsiteFolder() {
+                if (!window.isSecureContext || !["localhost", "127.0.0.1"].includes(window.location.hostname)) {
+                    return;
+                }
+                try {
+                    const handle = await loadSiteFolderHandle();
+                    if (!handle || typeof handle.queryPermission !== "function") {
+                        return;
+                    }
+                    const permission = await handle.queryPermission({ mode: "readwrite" });
+                    if (permission !== "granted") {
+                        setSavesStatus("Your website folder is remembered. Choose it again to reconnect and resume normal relative file URLs.");
+                        return;
+                    }
+                    siteDirectoryHandle = handle;
+                    await connectExistingSiteProjects(handle);
+                    newSaveFolderButton.disabled = !savesStorageReady;
+                    renderSaveFolders();
+                    setSavesStatus("Website folder reconnected. Project pages now load their real relative files.");
+                } catch (error) {
+                    setSavesStatus(`Could not restore website folder access: ${error.message}. Choose the website folder again to reconnect.`);
+                }
+            }
+
+            async function chooseWebsiteFolder() {
+                if (typeof window.showDirectoryPicker !== "function") {
+                    setSavesStatus("This browser cannot grant website-folder access. Use a recent Chromium browser on localhost.");
+                    return;
+                }
+                if (!window.isSecureContext || !["localhost", "127.0.0.1"].includes(window.location.hostname)) {
+                    setSavesStatus("Real website folders work only when this editor is served from localhost (for example, Live Server). A hosted GitHub Pages site cannot write files into its published folder.");
+                    return;
+                }
+
+                try {
+                    const rootHandle = await window.showDirectoryPicker({ mode: "readwrite" });
+                    siteDirectoryHandle = await getWritableSiteDirectory(rootHandle);
+                    await storeSiteFolderHandle(siteDirectoryHandle);
+                    await connectExistingSiteProjects(siteDirectoryHandle);
+                    newSaveFolderButton.disabled = !savesStorageReady;
+                    renderSaveFolders();
+                    setSavesStatus("Website folder connected. NEW creates a real folder beside this editor; relative CSS, JavaScript, and HTML links can load normally.");
+                } catch (error) {
+                    if (error.name === "AbortError") {
+                        return;
+                    }
+                    siteDirectoryHandle = null;
+                    siteProjectDirectories.clear();
+                    newSaveFolderButton.disabled = !savesStorageReady;
+                    renderSaveFolders();
+                    setSavesStatus(`Could not connect the website folder: ${error.message}`);
+                }
+            }
+
+            async function writeSiteProjectFile(folder, file) {
+                const directoryHandle = siteProjectDirectories.get(folder.id);
+                if (!directoryHandle) {
+                    return;
+                }
+                const fileHandle = await directoryHandle.getFileHandle(file.name, { create: true });
+                const writable = await fileHandle.createWritable();
+                await writable.write(file.code);
+                await writable.close();
+            }
+
+            function queueSiteProjectFileWrite(folder, file) {
+                const key = `${folder.id}/${file.id}`;
+                const previousWrite = siteFileWriteQueues.get(key) || Promise.resolve();
+                const nextWrite = previousWrite
+                    .catch(() => {})
+                    .then(() => writeSiteProjectFile(folder, file));
+                siteFileWriteQueues.set(key, nextWrite);
+                nextWrite.then(() => {
+                    if (siteFileWriteQueues.get(key) === nextWrite) {
+                        siteFileWriteQueues.delete(key);
+                    }
+                }).catch((error) => {
+                    setSavesStatus(`Could not write ${folder.name}/${file.name} into the website folder: ${error.message}`);
+                    if (siteFileWriteQueues.get(key) === nextWrite) {
+                        siteFileWriteQueues.delete(key);
+                    }
+                });
+                return nextWrite;
+            }
+
+            function scheduleSiteProjectFileWrite(folder, file) {
+                if (!siteProjectDirectories.has(folder.id)) {
+                    return;
+                }
+                const key = `${folder.id}/${file.id}`;
+                window.clearTimeout(siteFileWriteTimers.get(key));
+                siteFileWriteTimers.set(key, window.setTimeout(() => {
+                    siteFileWriteTimers.delete(key);
+                    queueSiteProjectFileWrite(folder, file).then(() => {
+                        if (findSaveFolder(selectedSaveFolderId) === folder) {
+                            renderSavedPreview(folder);
+                        }
+                    }).catch(() => {});
+                }, 300));
+            }
+
+            async function flushSiteProjectWrites(folder) {
+                const writes = [];
+                folder.files.forEach((file) => {
+                    const key = `${folder.id}/${file.id}`;
+                    const timer = siteFileWriteTimers.get(key);
+                    if (timer) {
+                        window.clearTimeout(timer);
+                        siteFileWriteTimers.delete(key);
+                        writes.push(queueSiteProjectFileWrite(folder, file));
+                    } else if (siteFileWriteQueues.has(key)) {
+                        writes.push(siteFileWriteQueues.get(key));
+                    }
+                });
+                await Promise.all(writes);
+            }
+
+            function getSaveFileType(fileName) {
+                const extension = fileName.slice(fileName.lastIndexOf(".") + 1).toLowerCase();
+                const types = {
+                    html: { extension, icon: "html", kind: "html" },
+                    css: { extension, icon: "css", kind: "css" },
+                    js: { extension, icon: "javascript", kind: "javascript" },
+                    ts: { extension, icon: "data_object", kind: "typescript" }
+                };
+                return Object.prototype.hasOwnProperty.call(types, extension) ? types[extension] : null;
+            }
+
+            function getPreviewAssetUrl(folder, file, mimeType) {
+                const assetKey = `${folder.id}/${file.id}`;
+                const cachedAsset = previewAssetUrls.get(assetKey);
+                if (cachedAsset?.code === file.code) {
+                    return cachedAsset.url;
+                }
+                if (cachedAsset) {
+                    URL.revokeObjectURL(cachedAsset.url);
+                }
+                const url = URL.createObjectURL(new Blob([file.code], { type: mimeType }));
+                previewAssetUrls.set(assetKey, { code: file.code, url });
+                return url;
+            }
+
+            function selectSaveFile(folder, file) {
+                selectedSaveFolderId = folder.id;
+                selectedSaveFileId = file.id;
+                folder.activeFileId = file.id;
+                if (getSaveFileType(file.name)?.kind === "html") {
+                    folder.previewFileId = file.id;
+                }
+                saveData.activeFolderId = folder.id;
+                saveData.activeFileId = file.id;
+                expandedSaveFolders.add(folder.id);
+                savesEditor.value = file.code;
+                savesEditor.setAttribute("aria-label", `Code editor for ${file.name}`);
+                savesEditor.placeholder = `Write ${file.name}…`;
+                savesEditor.dataset.saveFileId = file.id;
+                savesEditor.dataset.fileType = getSaveFileType(file.name)?.kind || "";
+                savesEditor.dispatchEvent(new Event("input", { bubbles: true }));
+                renderSaveFolders();
+                persistSaveData();
+                const type = getSaveFileType(file.name);
+                if (type?.kind === "typescript") {
+                    setSavesStatus(`Editing ${folder.name} / ${file.name}. TypeScript is not run in Preview; compile it to JavaScript first.`);
+                } else {
+                    setSavesStatus(`Editing ${folder.name} / ${file.name}. Changes are saved automatically.`);
+                }
+            }
+
+            async function addSaveFile(folder, fileName, initialCode = "") {
+                const normalizedName = fileName.trim();
+                if (!normalizedName) {
+                    setSavesStatus("Enter a name for the new file.");
+                    return;
+                }
+                if (
+                    /[\\/]/.test(normalizedName)
+                    || normalizedName.lastIndexOf(".") < 1
+                    || !getSaveFileType(normalizedName)
+                    || !validateWebsiteFolderName(normalizedName)
+                ) {
+                    setSavesStatus("Use a file name ending in .html, .css, .js, or .ts.");
+                    return;
+                }
+                if (folder.files.some((file) => file.name.toLowerCase() === normalizedName.toLowerCase())) {
+                    setSavesStatus(`A file named "${normalizedName}" already exists in this folder.`);
+                    return;
+                }
+
+                const file = {
+                    id: createSaveId(),
+                    name: normalizedName,
+                    code: initialCode
+                };
+                const directoryHandle = siteProjectDirectories.get(folder.id);
+                if (directoryHandle) {
+                    try {
+                        await directoryHandle.getFileHandle(normalizedName);
+                        setSavesStatus(`A file named "${normalizedName}" already exists in the website folder.`);
+                        return;
+                    } catch (error) {
+                        if (error.name !== "NotFoundError") {
+                            setSavesStatus(`Could not check the website folder: ${error.message}`);
+                            return;
+                        }
+                    }
+                    try {
+                        const fileHandle = await directoryHandle.getFileHandle(normalizedName, { create: true });
+                        const writable = await fileHandle.createWritable();
+                        await writable.write(initialCode);
+                        await writable.close();
+                    } catch (error) {
+                        setSavesStatus(`Could not create ${normalizedName} in the website folder: ${error.message}`);
+                        return;
+                    }
+                }
+                folder.files.push(file);
+                selectSaveFile(folder, file);
+            }
+
+            async function addSaveFolder() {
+                const initialCode = savesEditor.value;
+                const enteredName = window.prompt("Choose a name for this save folder:");
+                if (enteredName === null) {
+                    return;
+                }
+                const folderName = enteredName.trim();
+                if (!validateWebsiteFolderName(folderName)) {
+                    setSavesStatus("Choose a folder name without path separators, reserved characters, or a trailing dot.");
+                    return;
+                }
+                if (saveData.folders.some((folder) => folder.name.toLowerCase() === folderName.toLowerCase())) {
+                    setSavesStatus(`A folder named "${folderName}" already exists.`);
+                    return;
+                }
+
+                let projectDirectory = null;
+                if (siteDirectoryHandle) {
+                    try {
+                        await siteDirectoryHandle.getDirectoryHandle(folderName);
+                        setSavesStatus(`A real website folder named "${folderName}" already exists. Choose another name to avoid overwriting it.`);
+                        return;
+                    } catch (error) {
+                        if (error.name !== "NotFoundError") {
+                            setSavesStatus(`Could not check the website folder: ${error.message}`);
+                            return;
+                        }
+                    }
+
+                    try {
+                        projectDirectory = await siteDirectoryHandle.getDirectoryHandle(folderName, { create: true });
+                        const indexHandle = await projectDirectory.getFileHandle("index.html", { create: true });
+                        const writable = await indexHandle.createWritable();
+                        await writable.write(initialCode);
+                        await writable.close();
+                    } catch (error) {
+                        setSavesStatus(`Could not create the real project folder: ${error.message}`);
+                        return;
+                    }
+                }
+
+                const indexFile = {
+                    id: createSaveId(),
+                    name: "index.html",
+                    code: initialCode
+                };
+                const folder = {
+                    id: createSaveId(),
+                    name: folderName,
+                    activeFileId: null,
+                    files: [indexFile],
+                    siteBacked: Boolean(projectDirectory)
+                };
+                if (projectDirectory) {
+                    siteProjectDirectories.set(folder.id, projectDirectory);
+                }
+                saveData.folders.push(folder);
+                expandedSaveFolders.add(folder.id);
+                selectedSaveFolderId = folder.id;
+                selectSaveFile(folder, indexFile);
+                setSavesStatus(projectDirectory
+                    ? `Created ${folderName} beside kindexdmien.html. Its index.html is a real file on disk.`
+                    : `Created ${folderName} in this browser. Choose the website folder first to create real disk files.`);
+            }
+
+            function addSaveFileToSelectedFolder() {
+                const folder = findSaveFolder(selectedSaveFolderId);
+                if (!folder) {
+                    setSavesStatus("Select a folder before creating a file.");
+                    return;
+                }
+                const suggestedName = `file-${folder.files.length + 1}.html`;
+                const enteredName = window.prompt("Name the new file (.html, .css, .js, or .ts):", suggestedName);
+                if (enteredName === null) {
+                    return;
+                }
+                addSaveFile(folder, enteredName, "");
+            }
+
+            function findRelativeSaveFile(folder, currentPage, href) {
+                if (!href || href.startsWith("#")) {
+                    return null;
+                }
+
+                let resolvedUrl;
+                try {
+                    resolvedUrl = new URL(href, `https://saved.invalid/${encodeURIComponent(currentPage.name)}`);
+                } catch (error) {
+                    if (error instanceof TypeError) {
+                        return null;
+                    }
+                    throw error;
+                }
+                if (resolvedUrl.origin !== "https://saved.invalid") {
+                    return null;
+                }
+
+                let fileName;
+                try {
+                    fileName = decodeURIComponent(resolvedUrl.pathname.slice(resolvedUrl.pathname.lastIndexOf("/") + 1));
+                } catch (error) {
+                    if (error instanceof URIError) {
+                        return null;
+                    }
+                    throw error;
+                }
+                return folder.files.find((file) => file.name.toLowerCase() === fileName.toLowerCase()) || null;
+            }
+
+            function buildSavedPreviewSource(folder, requestedPageFile = null) {
+                const pageFile = requestedPageFile
+                    || findSaveFile(folder, folder.previewFileId)
+                    || folder.files.find((file) => file.name.toLowerCase() === "index.html")
+                    || folder.files.find((file) => getSaveFileType(file.name)?.kind === "html");
+                if (!pageFile) {
+                    return null;
+                }
+
+                const parsedPage = new DOMParser().parseFromString(getPageSource(pageFile.code), "text/html");
+                let hasLinkedTypeScript = false;
+
+                parsedPage.querySelectorAll('link[rel~="stylesheet" i][href]').forEach((link) => {
+                    const linkedFile = findRelativeSaveFile(folder, pageFile, link.getAttribute("href"));
+                    if (linkedFile && getSaveFileType(linkedFile.name)?.kind === "css") {
+                        link.setAttribute("href", getPreviewAssetUrl(folder, linkedFile, "text/css"));
+                        link.removeAttribute("integrity");
+                        link.removeAttribute("crossorigin");
+                    }
+                });
+
+                parsedPage.querySelectorAll("script[src]").forEach((script) => {
+                    const linkedFile = findRelativeSaveFile(folder, pageFile, script.getAttribute("src"));
+                    const type = linkedFile && getSaveFileType(linkedFile.name);
+                    if (type?.kind === "javascript") {
+                        script.setAttribute(
+                            "src",
+                            getPreviewAssetUrl(folder, linkedFile, "text/javascript")
+                        );
+                        script.removeAttribute("integrity");
+                        script.removeAttribute("crossorigin");
+                    } else if (type?.kind === "typescript") {
+                        script.remove();
+                        hasLinkedTypeScript = true;
+                    }
+                });
+
+                parsedPage.querySelectorAll("a[href]").forEach((link) => {
+                    const linkedFile = findRelativeSaveFile(folder, pageFile, link.getAttribute("href"));
+                    if (linkedFile && getSaveFileType(linkedFile.name)?.kind === "html") {
+                        link.setAttribute("href", `#_saved_file=${encodeURIComponent(linkedFile.id)}`);
+                    }
+                });
+
+                const doctype = parsedPage.doctype ? "<!DOCTYPE html>" : "";
+                return {
+                    source: `${doctype}${parsedPage.documentElement.outerHTML}`,
+                    hasLinkedTypeScript,
+                    folderId: folder.id,
+                    pageFileId: pageFile.id
+                };
+            }
+
+            function renderSavedPreview(folder) {
+                const previewFrame = document.getElementById("outputted");
+                const pageFile = findSaveFile(folder, folder.previewFileId)
+                    || folder.files.find((file) => file.name.toLowerCase() === "index.html")
+                    || folder.files.find((file) => getSaveFileType(file.name)?.kind === "html");
+                if (folder.siteBacked && !siteProjectDirectories.has(folder.id)) {
+                    previewFrame.removeAttribute("src");
+                    previewFrame.removeAttribute("srcdoc");
+                    setSavesStatus("Reconnect the website folder to preview this project with real relative files.");
+                    return;
+                }
+                const projectUrl = pageFile && getWebsiteProjectUrl(folder, pageFile);
+                if (projectUrl) {
+                    previewFrame.removeAttribute("srcdoc");
+                    if (previewFrame.src !== projectUrl) {
+                        previewFrame.src = projectUrl;
+                    } else {
+                        previewFrame.contentWindow.location.reload();
+                    }
+                    return;
+                }
+
+                const preview = buildSavedPreviewSource(folder);
+                if (!preview) {
+                    return;
+                }
+
+                previewFrame.removeAttribute("src");
+                previewFrame.srcdoc = preview.source;
+                if (preview.hasLinkedTypeScript) {
+                    setSavesStatus(`${folder.name} previewed. Linked TypeScript is skipped; compile it to JavaScript first.`);
+                }
+            }
+
+            window.getSavedPreviewSource = () => {
+                const folder = findSaveFolder(selectedSaveFolderId);
+                return folder ? buildSavedPreviewSource(folder) : null;
+            };
+
+            window.refreshSavedPreview = () => {
+                const folder = findSaveFolder(selectedSaveFolderId);
+                if (folder) {
+                    renderSavedPreview(folder);
+                }
+            };
+
+            window.getSavedDevToolsFiles = () => {
+                const folder = findSaveFolder(selectedSaveFolderId);
+                if (!folder) {
+                    return null;
+                }
+
+                return {
+                    folderName: folder.name,
+                    activePath: `saved/${selectedSaveFileId}`,
+                    files: folder.files.map((file) => {
+                        const type = getSaveFileType(file.name);
+                        return {
+                            name: file.name,
+                            path: `saved/${file.id}`,
+                            kind: type?.kind || "text",
+                            icon: type?.icon || "draft",
+                            content: file.code
+                        };
+                    })
+                };
+            };
+
+            function renderSaveFolders() {
+                savesList.replaceChildren();
+                const selectedFolder = findSaveFolder(selectedSaveFolderId);
+                newSaveFileButton.disabled = !savesStorageReady || !selectedFolder;
+
+                if (!saveData.folders.length) {
+                    const empty = document.createElement("div");
+                    empty.className = "saves-empty";
+                    empty.textContent = siteDirectoryHandle
+                        ? "No project folders yet. Choose NEW to create a real folder."
+                        : "Choose NEW to save a browser project, or choose the website folder first to create real disk files.";
+                    savesList.append(empty);
+                    return;
+                }
+
+                saveData.folders.forEach((folder) => {
+                    const folderButton = document.createElement("button");
+                    const chevron = document.createElement("span");
+                    const folderIcon = document.createElement("span");
+                    const folderLabel = document.createElement("span");
+                    folderButton.type = "button";
+                    folderButton.className = `saves-folder${folder.id === selectedSaveFolderId ? " selected" : ""}`;
+                    folderButton.title = "Double-click to open this folder's last active file";
+                    chevron.className = "mso";
+                    chevron.textContent = expandedSaveFolders.has(folder.id) ? "expand_more" : "chevron_right";
+                    folderIcon.className = "mso";
+                    folderIcon.textContent = "folder";
+                    folderLabel.className = "saves-label";
+                    folderLabel.textContent = folder.name;
+                    folderButton.append(chevron, folderIcon, folderLabel);
+                    folderButton.addEventListener("click", () => {
+                        selectedSaveFolderId = folder.id;
+                        if (expandedSaveFolders.has(folder.id)) {
+                            expandedSaveFolders.delete(folder.id);
+                        } else {
+                            expandedSaveFolders.add(folder.id);
+                        }
+                        renderSaveFolders();
+                        setSavesStatus(`Double-click "${folder.name}" to reopen its last active file.`);
+                    });
+                    folderButton.addEventListener("dblclick", () => {
+                        const activeFile = findSaveFile(folder, folder.activeFileId) || folder.files[0];
+                        if (activeFile) {
+                            selectSaveFile(folder, activeFile);
+                        } else {
+                            setSavesStatus("This folder has no files yet. Choose New file to add one.");
+                        }
+                    });
+                    savesList.append(folderButton);
+
+                    if (expandedSaveFolders.has(folder.id)) {
+                        folder.files.forEach((file) => {
+                            const fileButton = document.createElement("button");
+                            const fileIcon = document.createElement("span");
+                            const fileLabel = document.createElement("span");
+                            fileButton.type = "button";
+                            fileButton.className = `saves-file${file.id === selectedSaveFileId ? " selected" : ""}`;
+                            const type = getSaveFileType(file.name);
+                            fileIcon.className = `mso file-${type ? type.extension : "unknown"}`;
+                            fileIcon.textContent = type ? type.icon : "draft";
+                            fileLabel.className = "saves-label";
+                            fileLabel.textContent = file.name;
+                            fileButton.append(fileIcon, fileLabel);
+                            fileButton.addEventListener("click", () => selectSaveFile(folder, file));
+                            savesList.append(fileButton);
+                        });
+                    }
+                });
+            }
+
+            loadSaveData();
+            renderSaveFolders();
+            newSaveFolderButton.disabled = !savesStorageReady;
+            newSaveFileButton.disabled = !savesStorageReady || !findSaveFolder(selectedSaveFolderId);
+            setSavesStatus("Saves are stored in this browser. Choose the website folder to create real project folders for normal relative links.");
+            chooseSiteFolderButton.addEventListener("click", chooseWebsiteFolder);
+            newSaveFolderButton.addEventListener("click", addSaveFolder);
+            newSaveFileButton.addEventListener("click", addSaveFileToSelectedFolder);
+            savesEditor.addEventListener("input", () => {
+                const folder = findSaveFolder(selectedSaveFolderId);
+                const file = findSaveFile(folder, selectedSaveFileId);
+                if (!file) {
+                    return;
+                }
+                file.code = savesEditor.value;
+                const type = getSaveFileType(file.name);
+                if (persistSaveData()) {
+                    setSavesStatus(type?.kind === "typescript"
+                        ? `Saved ${folder.name} / ${file.name}. TypeScript is not run in Preview; compile it to JavaScript first.`
+                        : `Saved ${folder.name} / ${file.name}.`);
+                }
+                if (siteProjectDirectories.has(folder.id)) {
+                    scheduleSiteProjectFileWrite(folder, file);
+                } else {
+                    renderSavedPreview(folder);
+                }
+            });
+
+            function handleSavedPageNavigation(request, savedWindow = null) {
+                const folder = findSaveFolder(request.folderId);
+                const file = findSaveFile(folder, request.fileId);
+                if (!folder || !file || getSaveFileType(file.name)?.kind !== "html") {
+                    return;
+                }
+                folder.previewFileId = file.id;
+                if (savedWindow) {
+                    const preview = buildSavedPreviewSource(folder, file);
+                    if (preview) {
+                        savedWindow.document.open();
+                        savedWindow.document.write(preview.source);
+                        savedWindow.document.close();
+                    }
+                }
+                selectSaveFile(folder, file);
+            }
+
+            function handleSavedPreviewLinkClick(event) {
+                const target = event.target;
+                const link = target && typeof target.closest === "function"
+                    ? target.closest('a[href^="#_saved_file="]')
+                    : null;
+                if (!link) {
+                    return;
+                }
+                const folder = findSaveFolder(selectedSaveFolderId);
+                if (!folder) {
+                    return;
+                }
+                const fileId = decodeURIComponent(link.getAttribute("href").slice("#_saved_file=".length));
+                const file = findSaveFile(folder, fileId);
+                if (!file || getSaveFileType(file.name)?.kind !== "html") {
+                    return;
+                }
+                event.preventDefault();
+                handleSavedPageNavigation({ folderId: folder.id, fileId });
+            }
+
+            document.getElementById("outputted").addEventListener("load", () => {
+                const previewFrame = document.getElementById("outputted");
+                const previewDocument = previewFrame.contentDocument;
+                previewDocument?.addEventListener("click", handleSavedPreviewLinkClick);
+                const folder = findSaveFolder(selectedSaveFolderId);
+                if (folder && siteProjectDirectories.has(folder.id)) {
+                    const projectDirectoryUrl = new URL(`${encodeURIComponent(folder.name)}/`, window.location.href);
+                    try {
+                        const frameUrl = new URL(previewFrame.contentWindow.location.href);
+                        if (frameUrl.origin === projectDirectoryUrl.origin
+                            && frameUrl.pathname.startsWith(projectDirectoryUrl.pathname)) {
+                            const pageName = decodeURIComponent(frameUrl.pathname.slice(projectDirectoryUrl.pathname.length));
+                            const file = folder.files.find((candidate) => candidate.name === pageName);
+                            if (file && getSaveFileType(file.name)?.kind === "html" && file.id !== selectedSaveFileId) {
+                                folder.previewFileId = file.id;
+                                selectSaveFile(folder, file);
+                            }
+                        }
+                    } catch (error) {
+                        if (!(error instanceof TypeError)) {
+                            setSavesStatus(`Could not read the preview page location: ${error.message}`);
+                        }
+                    }
+                }
+            });
+
+            window.openCreatedSavedPage = (savedPage) => {
+                const win = window.open("about:blank", "_blank");
+                if (!win) {
+                    return null;
+                }
+                win.document.open();
+                win.document.write(savedPage.source);
+                win.document.close();
+                if (savedPage.folderId) {
+                    win.document.addEventListener("click", (event) => {
+                        const target = event.target;
+                        const link = target && typeof target.closest === "function"
+                            ? target.closest('a[href^="#_saved_file="]')
+                            : null;
+                        if (!link) {
+                            return;
+                        }
+                        const fileId = decodeURIComponent(link.getAttribute("href").slice("#_saved_file=".length));
+                        event.preventDefault();
+                        handleSavedPageNavigation({ folderId: savedPage.folderId, fileId }, win);
+                    });
+                }
+                return win;
+            };
+
+            const lastFolder = findSaveFolder(saveData.activeFolderId)
+                || [...saveData.folders].reverse().find((folder) => findSaveFile(folder, folder.activeFileId));
+            const lastFile = findSaveFile(lastFolder, saveData.activeFileId)
+                || findSaveFile(lastFolder, lastFolder && lastFolder.activeFileId);
+            if (lastFolder && lastFile) {
+                selectSaveFile(lastFolder, lastFile);
+            }
+            restoreWebsiteFolder();
+
+            savesButton.addEventListener("click", () => {
+                const showSaves = !savesPanel.hidden;
+                savesPanel.hidden = showSaves;
+                aboutPanel.hidden = !showSaves;
+                if (!showSaves) {
+                    setSavesStatus(saveData.folders.length
+                        ? "Double-click a folder to return to its last active code file."
+                        : "Create a folder to start saving code.");
+                }
+            });
+
+            document.querySelectorAll('.sidebutton').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('.sidebutton').forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    if (btn !== savesButton) {
+                        savesPanel.hidden = true;
+                        aboutPanel.hidden = false;
+                    }
+                });
+            });
+        </script>
+        <script data-type="text/javascript">
+            let personalVisits = Number(localStorage.getItem("personal-visits")) || 0;
+                
+            personalVisits++;
+                
+            localStorage.setItem("personal-visits", personalVisits);
+                
+            document.getElementById("personalvisits").textContent =
+                `Your Visits: ${personalVisits}`;
+        </script>
+        <script>
+            (() => {
+                console.warn("More Updates Coming Soon! (10/18/2026)");
+            })();
+        </script>
+        <script>
+            (() => {
+                const iframe = document.getElementById("outputted");
+                const editor = document.getElementById("codepage");
+                const fileTree = document.getElementById("fileTree");
+                const sourceViewer = document.getElementById("sourceViewer");
+                const sourceEmpty = document.getElementById("sourceEmpty");
+                const sourceFileName = document.getElementById("sourceFileName");
+                const sourceFileIcon = document.getElementById("sourceFileIcon");
+                const status = document.getElementById("devtoolsStatus");
+                const previewTab = document.getElementById("previewTab");
+                const devtoolsTab = document.getElementById("devtoolsTab");
+                const previewView = document.getElementById("previewView");
+                const devtoolsView = document.getElementById("devtoolsView");
+                const expandedFolders = new Set(["iframe"]);
+                let sourceFiles = [];
+                let selectedPath = "";
+                let sourceRootName = "iframe";
+                let sourceContext = "iframe";
+
+                const escapeHtml = (text) => text.replace(/[&<>"']/g, (character) => ({
+                    "&": "&amp;",
+                    "<": "&lt;",
+                    ">": "&gt;",
+                    '"': "&quot;",
+                    "'": "&#39;"
+                })[character]);
+
+                function wrapSyntax(text, className) {
+                    return `<span class="${className}">${escapeHtml(text)}</span>`;
+                }
+
+                function highlightHtml(source) {
+                    const tokens = /\x3c!--[\s\S]*?-->|<!doctype\b[^>]*>|<\/?[A-Za-z][\w:-]*(?:\s[^<>]*?)?\s*\/?>|&[A-Za-z#][\w#]*;/gi;
+                    let result = "";
+                    let lastIndex = 0;
+                    let match;
+
+                    while ((match = tokens.exec(source)) !== null) {
+                        result += escapeHtml(source.slice(lastIndex, match.index));
+                        const token = match[0];
+                        if (token.startsWith("<!--")) {
+                            result += wrapSyntax(token, "syntax-comment");
+                        } else if (/^<!doctype/i.test(token)) {
+                            result += wrapSyntax(token, "syntax-keyword");
+                        } else if (token.startsWith("&")) {
+                            result += wrapSyntax(token, "syntax-number");
+                        } else {
+                            const tag = token.match(/^(<\/?)([A-Za-z][\w:-]*)([\s\S]*?)(\/?>)$/);
+                            if (!tag) {
+                                result += escapeHtml(token);
+                            } else {
+                                result += escapeHtml(tag[1]) + wrapSyntax(tag[2], "syntax-tag");
+                                const attributes = tag[3];
+                                const attributeTokens = /([^\s=/>]+)(\s*=\s*)("[^"]*"|'[^']*'|[^\s>]+)?/g;
+                                let attributeIndex = 0;
+                                let attributeMatch;
+                                while ((attributeMatch = attributeTokens.exec(attributes)) !== null) {
+                                    result += escapeHtml(attributes.slice(attributeIndex, attributeMatch.index));
+                                    result += wrapSyntax(attributeMatch[1], "syntax-attribute");
+                                    result += escapeHtml(attributeMatch[2] || "");
+                                    if (attributeMatch[3]) {
+                                        result += wrapSyntax(attributeMatch[3], "syntax-string");
+                                    }
+                                    attributeIndex = attributeTokens.lastIndex;
+                                }
+                                result += escapeHtml(attributes.slice(attributeIndex)) + escapeHtml(tag[4]);
+                            }
+                        }
+                        lastIndex = tokens.lastIndex;
+                    }
+
+                    return result + escapeHtml(source.slice(lastIndex));
+                }
+
+                function highlightCss(source) {
+                    const tokens = /\/\*[\s\S]*?\*\/|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|@[A-Za-z_-][\w-]*|#[\da-fA-F]{3,8}\b|\b\d+(?:\.\d+)?(?:%|[A-Za-z]+)?\b|[A-Za-z_-][\w-]*|[.#{}:;,()>+~]/g;
+                    let result = "";
+                    let lastIndex = 0;
+                    let match;
+
+                    while ((match = tokens.exec(source)) !== null) {
+                        const token = match[0];
+                        result += escapeHtml(source.slice(lastIndex, match.index));
+                        if (token.startsWith("/*")) {
+                            result += wrapSyntax(token, "syntax-comment");
+                        } else if (/^["']/.test(token)) {
+                            result += wrapSyntax(token, "syntax-string");
+                        } else if (token[0] === "@") {
+                            result += wrapSyntax(token, "syntax-keyword");
+                        } else if (/^#[\da-f]/i.test(token) || /^\d/.test(token)) {
+                            result += wrapSyntax(token, "syntax-number");
+                        } else if (/^[A-Za-z_-]/.test(token)) {
+                            const following = source.slice(tokens.lastIndex).match(/^\s*:/);
+                            const className = following ? "syntax-property" : "syntax-selector";
+                            result += wrapSyntax(token, className);
+                        } else {
+                            result += wrapSyntax(token, "syntax-operator");
+                        }
+                        lastIndex = tokens.lastIndex;
+                    }
+
+                    return result + escapeHtml(source.slice(lastIndex));
+                }
+
+                function highlightJavaScript(source) {
+                    const tokens = /\/\*[\s\S]*?\*\/|\/\/[^\n]*|`(?:\\.|[^`\\])*`|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|\b\d+(?:\.\d+)?(?:[eE][+-]?\d+)?\b|[A-Za-z_$][\w$]*|===|!==|=>|==|!=|<=|>=|&&|\|\||\?\?|[{}()\[\].,;:?~+\-*\/%<>=!&|^]/g;
+                    const keywords = new Set([
+                        "async", "await", "break", "case", "catch", "class", "const", "continue",
+                        "debugger", "default", "delete", "do", "else", "export", "extends", "false",
+                        "finally", "for", "from", "function", "if", "import", "in", "instanceof",
+                        "let", "new", "null", "of", "return", "static", "super", "switch", "this",
+                        "throw", "true", "try", "typeof", "undefined", "var", "void", "while", "with",
+                        "yield", "abstract", "any", "as", "asserts", "bigint", "boolean", "declare",
+                        "enum", "implements", "infer", "interface", "is", "keyof", "never", "number",
+                        "object", "private", "protected", "public", "readonly", "satisfies", "string",
+                        "type", "unique", "unknown"
+                    ]);
+                    let result = "";
+                    let lastIndex = 0;
+                    let match;
+
+                    while ((match = tokens.exec(source)) !== null) {
+                        const token = match[0];
+                        result += escapeHtml(source.slice(lastIndex, match.index));
+                        if (token.startsWith("//") || token.startsWith("/*")) {
+                            result += wrapSyntax(token, "syntax-comment");
+                        } else if (/^[`"']/.test(token)) {
+                            result += wrapSyntax(token, "syntax-string");
+                        } else if (/^\d/.test(token)) {
+                            result += wrapSyntax(token, "syntax-number");
+                        } else if (keywords.has(token)) {
+                            result += wrapSyntax(token, "syntax-keyword");
+                        } else if (/^(===|!==|=>|==|!=|<=|>=|&&|\|\||\?\?|[{}()\[\].,;:?~+\-*\/%<>=!&|^])$/.test(token)) {
+                            result += wrapSyntax(token, "syntax-operator");
+                        } else {
+                            result += escapeHtml(token);
+                        }
+                        lastIndex = tokens.lastIndex;
+                    }
+
+                    return result + escapeHtml(source.slice(lastIndex));
+                }
+
+                function highlightedSource(file) {
+                    if (file.kind === "html") {
+                        return highlightHtml(file.content);
+                    }
+                    if (file.kind === "css") {
+                        return highlightCss(file.content);
+                    }
+                    return highlightJavaScript(file.content);
+                }
+
+                function renderSource(file) {
+                    sourceViewer.replaceChildren();
+                    sourceViewer.hidden = !file;
+                    sourceEmpty.hidden = Boolean(file);
+                    fileTree.querySelectorAll(".tree-entry[aria-current]").forEach((entry) => {
+                        entry.removeAttribute("aria-current");
+                    });
+
+                    if (!file) {
+                        sourceFileName.textContent = "Select a file";
+                        sourceFileIcon.textContent = "code";
+                        return;
+                    }
+
+                    sourceFileName.textContent = file.name;
+                    sourceFileIcon.textContent = file.icon;
+                    const highlightedLines = highlightedSource(file).split("\n");
+                    highlightedLines.forEach((line, index) => {
+                        const lineElement = document.createElement("span");
+                        const numberElement = document.createElement("span");
+                        const contentElement = document.createElement("span");
+                        lineElement.className = "source-line";
+                        numberElement.className = "source-line-number";
+                        numberElement.setAttribute("aria-hidden", "true");
+                        numberElement.textContent = String(index + 1);
+                        contentElement.className = "source-line-content";
+                        contentElement.innerHTML = line || "&#8203;";
+                        lineElement.append(numberElement, contentElement);
+                        sourceViewer.append(lineElement);
+                    });
+                    selectedPath = file.path;
+                    const selectedEntry = fileTree.querySelector(`[data-path="${CSS.escape(file.path)}"]`);
+                    if (selectedEntry) {
+                        selectedEntry.setAttribute("aria-current", "page");
+                    }
+                }
+
+                function makeTreeEntry(label, icon, className, depth) {
+                    const entry = document.createElement("button");
+                    const iconElement = document.createElement("span");
+                    const labelElement = document.createElement("span");
+                    entry.type = "button";
+                    entry.className = "tree-entry";
+                    entry.style.paddingLeft = `${8 + depth * 12}px`;
+                    iconElement.className = `mso tree-icon ${className}`;
+                    iconElement.setAttribute("aria-hidden", "true");
+                    iconElement.textContent = icon;
+                    labelElement.textContent = label;
+                    entry.append(iconElement, labelElement);
+                    return entry;
+                }
+
+                function addFolder(parent, label, key, children, depth) {
+                    const folder = makeTreeEntry(label, "folder", "", depth);
+                    const chevron = document.createElement("span");
+                    const childContainer = document.createElement("div");
+                    const expanded = expandedFolders.has(key);
+                    chevron.className = "mso tree-chevron";
+                    chevron.setAttribute("aria-hidden", "true");
+                    chevron.textContent = expanded ? "expand_more" : "chevron_right";
+                    folder.prepend(chevron);
+                    folder.dataset.folder = key;
+                    folder.setAttribute("aria-expanded", String(expanded));
+                    childContainer.className = "tree-children";
+                    childContainer.hidden = !expanded;
+
+                    children.forEach((file) => addFile(childContainer, file, depth + 1));
+                    folder.addEventListener("click", () => {
+                        if (expandedFolders.has(key)) {
+                            expandedFolders.delete(key);
+                        } else {
+                            expandedFolders.add(key);
+                        }
+                        renderTree();
+                    });
+
+                    parent.append(folder, childContainer);
+                }
+
+                function addFile(parent, file, depth) {
+                    const fileButton = makeTreeEntry(file.name, file.icon, `file-${file.kind}`, depth);
+                    fileButton.dataset.path = file.path;
+                    if (file.path === selectedPath) {
+                        fileButton.setAttribute("aria-current", "page");
+                    }
+                    fileButton.addEventListener("click", () => renderSource(file));
+                    parent.append(fileButton);
+                }
+
+                function renderTree() {
+                    fileTree.replaceChildren();
+                    const htmlFiles = sourceFiles.filter((file) => file.kind === "html");
+                    const styles = sourceFiles.filter((file) => file.kind === "css");
+                    const scripts = sourceFiles.filter((file) => file.kind === "javascript");
+                    const typescript = sourceFiles.filter((file) => file.kind === "typescript");
+                    const rootChildren = document.createDocumentFragment();
+
+                    htmlFiles.forEach((file) => addFile(rootChildren, file, 1));
+                    if (sourceFiles.some((file) => file.kind === "text")) {
+                        sourceFiles.filter((file) => file.kind === "text")
+                            .forEach((file) => addFile(rootChildren, file, 1));
+                    }
+                    if (styles.length) {
+                        addFolder(rootChildren, "styles", "styles", styles, 1);
+                    }
+                    if (scripts.length) {
+                        addFolder(rootChildren, "scripts", "scripts", scripts, 1);
+                    }
+                    if (typescript.length) {
+                        addFolder(rootChildren, "typescript", "typescript", typescript, 1);
+                    }
+                    addFolder(fileTree, sourceRootName, "iframe", [], 0);
+                    const rootFolder = fileTree.querySelector('[data-folder="iframe"]');
+                    const rootChildrenContainer = rootFolder.nextElementSibling;
+                    rootChildrenContainer.replaceChildren(rootChildren);
+                }
+
+                function collectSourceFiles(source) {
+                    const files = [{
+                        name: "index.html",
+                        path: "iframe/index.html",
+                        kind: "html",
+                        icon: "html",
+                        content: source
+                    }];
+                    let styleIndex = 0;
+                    let scriptIndex = 0;
+                    const stylePattern = /<style\b[^>]*>([\s\S]*?)<\/style\s*>/gi;
+                    const scriptPattern = new RegExp(
+                        "<script\\b(?![^>]*\\bsrc\\s*=)[^>]*>([\\s\\S]*?)<" + "\\x2fscript\\s*>",
+                        "gi"
+                    );
+                    let match;
+
+                    while ((match = stylePattern.exec(source)) !== null) {
+                        styleIndex += 1;
+                        files.push({
+                            name: `style-${styleIndex}.css`,
+                            path: `iframe/styles/style-${styleIndex}.css`,
+                            kind: "css",
+                            icon: "css",
+                            content: match[1]
+                        });
+                    }
+
+                    while ((match = scriptPattern.exec(source)) !== null) {
+                        if (!match[1].trim()) {
+                            continue;
+                        }
+                        scriptIndex += 1;
+                        files.push({
+                            name: `script-${scriptIndex}.js`,
+                            path: `iframe/scripts/script-${scriptIndex}.js`,
+                            kind: "javascript",
+                            icon: "javascript",
+                            content: match[1]
+                        });
+                    }
+
+                    return files;
+                }
+
+                function getSavedFiles() {
+                    if (typeof window.getSavedDevToolsFiles !== "function") {
+                        return null;
+                    }
+                    return window.getSavedDevToolsFiles();
+                }
+
+                function getFrameSource() {
+                    if (iframe.hasAttribute("srcdoc")) {
+                        return iframe.srcdoc;
+                    }
+                    const frameDocument = iframe.contentDocument;
+                    if (frameDocument && frameDocument.documentElement) {
+                        return `<!DOCTYPE html>\n${frameDocument.documentElement.outerHTML}`;
+                    }
+                    throw new Error("The iframe document is not accessible.");
+                }
+
+                function updateDevTools() {
+                    const savedSource = getSavedFiles();
+                    if (savedSource) {
+                        sourceRootName = savedSource.folderName;
+                        sourceFiles = savedSource.files;
+                        const nextContext = `${savedSource.folderName}:${savedSource.activePath}`;
+                        if (nextContext !== sourceContext) {
+                            selectedPath = savedSource.activePath;
+                        }
+                        sourceContext = nextContext;
+                        if (!sourceFiles.length) {
+                            selectedPath = "";
+                            renderTree();
+                            renderSource(null);
+                            status.textContent = `${savedSource.folderName} has no saved files.`;
+                            return;
+                        }
+                        selectedPath = sourceFiles.some((file) => file.path === selectedPath)
+                            ? selectedPath
+                            : sourceFiles[0].path;
+                        renderTree();
+                        renderSource(sourceFiles.find((file) => file.path === selectedPath));
+                        status.textContent = `${sourceFiles.length} saved source file${sourceFiles.length === 1 ? "" : "s"} · ${sourceFiles[0].name}`;
+                        return;
+                    }
+
+                    sourceRootName = "iframe";
+                    sourceContext = "iframe";
+                    let source;
+                    try {
+                        source = getFrameSource();
+                    } catch (error) {
+                        sourceFiles = [];
+                        selectedPath = "";
+                        fileTree.replaceChildren();
+                        renderSource(null);
+                        status.textContent = `Unable to inspect iframe: ${error.message}`;
+                        return;
+                    }
+
+                    const previousPath = selectedPath;
+                    sourceFiles = collectSourceFiles(source);
+                    selectedPath = sourceFiles.some((file) => file.path === previousPath)
+                        ? previousPath
+                        : sourceFiles[0].path;
+                    renderTree();
+                    renderSource(sourceFiles.find((file) => file.path === selectedPath));
+                    status.textContent = `${sourceFiles.length} source file${sourceFiles.length === 1 ? "" : "s"} · ${sourceFiles[0].name}`;
+                }
+
+                function setActivePanel(showDevTools) {
+                    previewTab.classList.toggle("active", !showDevTools);
+                    devtoolsTab.classList.toggle("active", showDevTools);
+                    previewTab.setAttribute("aria-selected", String(!showDevTools));
+                    devtoolsTab.setAttribute("aria-selected", String(showDevTools));
+                    previewView.hidden = showDevTools;
+                    devtoolsView.hidden = !showDevTools;
+                    if (showDevTools) {
+                        updateDevTools();
+                    }
+                }
+
+                previewTab.addEventListener("click", () => setActivePanel(false));
+                devtoolsTab.addEventListener("click", () => setActivePanel(true));
+                editor.addEventListener("input", updateDevTools);
+                iframe.addEventListener("load", updateDevTools);
+                updateDevTools();
+            })();
+        </script>
+    </body>
+</html>
