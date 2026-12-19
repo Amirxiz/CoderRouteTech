@@ -163,6 +163,50 @@
                 font-family: var(--sourceSans);
             }
 
+            .falling-snow {
+                position: fixed;
+                z-index: 10;
+                inset: 68px 0 0;
+                overflow: hidden;
+                pointer-events: none;
+            }
+
+            .falling-snow span {
+                position: absolute;
+                top: -10px;
+                width: 7px;
+                height: 7px;
+                border-radius: 50%;
+                background: #fff;
+                opacity: 0.68;
+                animation: snow-fall 16s linear infinite;
+            }
+
+            .falling-snow span:nth-child(1) { left: 5%; animation-delay: -3s; }
+            .falling-snow span:nth-child(2) { left: 13%; animation-duration: 20s; animation-delay: -12s; }
+            .falling-snow span:nth-child(3) { left: 22%; animation-duration: 14s; animation-delay: -7s; }
+            .falling-snow span:nth-child(4) { left: 31%; animation-duration: 19s; animation-delay: -15s; }
+            .falling-snow span:nth-child(5) { left: 40%; animation-duration: 15s; animation-delay: -5s; }
+            .falling-snow span:nth-child(6) { left: 49%; animation-duration: 21s; animation-delay: -10s; }
+            .falling-snow span:nth-child(7) { left: 58%; animation-duration: 17s; animation-delay: -2s; }
+            .falling-snow span:nth-child(8) { left: 67%; animation-duration: 22s; animation-delay: -14s; }
+            .falling-snow span:nth-child(9) { left: 76%; animation-duration: 16s; animation-delay: -8s; }
+            .falling-snow span:nth-child(10) { left: 85%; animation-duration: 19s; animation-delay: -4s; }
+            .falling-snow span:nth-child(11) { left: 94%; animation-duration: 14s; animation-delay: -11s; }
+            .falling-snow span:nth-child(12) { left: 98%; animation-duration: 20s; animation-delay: -6s; }
+
+            @keyframes snow-fall {
+                to {
+                    transform: translate3d(-24px, 110vh, 0);
+                }
+            }
+
+            @media (prefers-reduced-motion: reduce) {
+                .falling-snow {
+                    display: none;
+                }
+            }
+
             body::before {
                 content: "";
                 position: fixed;
@@ -787,6 +831,10 @@
                     overflow: auto;
                 }
 
+                .falling-snow {
+                    inset: 62px 0 0;
+                }
+
                 #maincontainer {
                     min-height: 100%;
                     height: auto;
@@ -940,6 +988,11 @@
         </style>
     </head>
     <body>
+        <div class="falling-snow" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+        </div>
         <div id="maincontainer">
             <div id="topbar">
                 <div style="padding-top: 15px; padding-left: 15px;">
@@ -970,7 +1023,7 @@
                             Coding projects, web experiments,
                             programming languages, and software
                             development projects. All made by Amirxiz.
-                            Small Christmas Update! Settings are to be added next. (12/1/2026).
+                            Recently Revamped too, with all projects being updated (10/18/2026).
                         </footer>
                     </section>
                     <section id="savesPanel" class="saves-panel" aria-label="Saved code folders" hidden>
